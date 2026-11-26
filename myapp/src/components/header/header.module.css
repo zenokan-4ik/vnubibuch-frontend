@@ -1,0 +1,76 @@
+.header {
+  background-color: #FFFFFF; 
+  border-bottom: 1px solid rgba(26, 54, 46, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 4px 12px rgba(0,0,0,0.02); 
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Lora', 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1A362E;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+  transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.link {
+  font-family: 'Inter', 'DM Sans', system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #2C2C2C;
+  text-decoration: none;
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #C5A059;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.link:hover {
+  color: #1A362E;
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+.active {
+  color: #1A362E;
+  font-weight: 600;
+}
+
+.active::after {
+  width: 100%;
+}

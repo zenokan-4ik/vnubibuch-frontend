@@ -1,0 +1,7 @@
+{
+  "Всего пользователей": "/api/stats/users",
+  "Всего книг": "/api/stats/books",
+  "Всего авторов": "/api/stats/authors",
+  "Всего переводчиков": "/api/stats/translators",
+  "Всего иллюстраторов": "/api/stats/illustrators"
+}

@@ -1,0 +1,151 @@
+.page {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  background-color: var(--color-bg-parchment);
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--color-surface-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-resting);
+  padding: 48px 40px 40px;
+  overflow: hidden;
+}
+
+.accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--color-accent-brass);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--color-primary-pine);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--color-border-subtle);
+  margin-bottom: 28px;
+  gap: 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.tab:hover {
+  color: var(--color-primary-pine);
+}
+
+.tab::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-accent-brass);
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tabActive {
+  color: var(--color-primary-pine);
+  font-weight: 600;
+}
+
+.tabActive::after {
+  width: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.submitBtn {
+  margin-top: 8px;
+  width: 100%;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 28px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.switchLink {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  color: var(--color-primary-pine);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.switchLink::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-accent-brass);
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.switchLink:hover {
+  color: var(--color-primary-pine);
+}
+
+.switchLink:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 40px 24px 32px;
+  }
+  .title {
+    font-size: 1.6rem;
+  }
+}
